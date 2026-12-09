@@ -1,0 +1,6 @@
+{
+  "plugin.freemyip-dns.name": "freemyip.com",
+  "plugin.freemyip-dns.description": "通过 freemyip.com 完成 ACME DNS-01 验证。",
+  "plugin.freemyip-dns.access.token": "令牌",
+  "plugin.freemyip-dns.config.httpTimeout": "HTTP 超时"
+}

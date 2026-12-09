@@ -1,0 +1,6 @@
+{
+  "plugin.freemyip-dns.name": "freemyip.com",
+  "plugin.freemyip-dns.description": "ACME DNS-01 via freemyip.com.",
+  "plugin.freemyip-dns.access.token": "Account token",
+  "plugin.freemyip-dns.config.httpTimeout": "API request timeout in seconds"
+}

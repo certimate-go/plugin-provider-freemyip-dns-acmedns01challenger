@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "freemyip-dns",
+  "access_provider_type": "freemyip-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "freemyip-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.freemyip-dns.name",
+  "description": "ACME DNS-01 via freemyip.com."
+}

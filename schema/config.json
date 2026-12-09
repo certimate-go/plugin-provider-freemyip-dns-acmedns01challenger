@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "freemyip-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.freemyip-dns.config.httpTimeout"
+      }
+    ]
+  }
+}
